@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DMusic</string>
+    <string name="nav_home">হোম</string>
+    <string name="nav_explore">এক্সপ্লোর</string>
+    <string name="nav_library">লাইব্রেরি</string>
+    <string name="nav_settings">সেটিংস</string>
+    <string name="hero_title">আপনার মুডের জন্য গান</string>
+    <string name="listen_now">এখনই শুনুন</string>
+    <string name="most_played">সবচেয়ে বেশি শোনা</string>
+    <string name="recently_played">সম্প্রতি শোনা</string>
+    <string name="recently_added">সম্প্রতি যোগ করা</string>
+    <string name="see_all">সব দেখুন</string>
+    <string name="t_songs">গান</string>
+    <string name="t_albums">অ্যালবাম</string>
+    <string name="t_artists">শিল্পী</string>
+    <string name="t_genres">ঘরানা</string>
+    <string name="t_folders">ফোল্ডার</string>
+    <string name="t_playlists">প্লেলিস্ট</string>
+    <string name="t_favorites">প্রিয়</string>
+    <string name="t_hidden">লুকানো ফোল্ডার</string>
+    <string name="new_playlist">নতুন প্লেলিস্ট</string>
+    <string name="search_hint">গান, শিল্পী, অ্যালবাম খুঁজুন</string>
+    <string name="perm_title">আপনার গানে অ্যাক্সেস দিন</string>
+    <string name="perm_body">DMusic আপনার ফোনে থাকা গান বাজায়। কোনো বিজ্ঞাপন নেই, ইন্টারনেটও লাগে না।</string>
+    <string name="grant">অনুমতি দিন</string>
+    <string name="empty_songs">এখনো কোনো গান পাওয়া যায়নি</string>
+    <string name="scan_now">গান স্ক্যান করুন</string>
+    <string name="s_appearance">অ্যাপিয়ারেন্স</string>
+    <string name="s_playback">প্লেব্যাক</string>
+    <string name="s_audio">অডিও</string>
+    <string name="s_library">লাইব্রেরি</string>
+    <string name="s_notification">নোটিফিকেশন</string>
+    <string name="s_privacy">প্রাইভেসি ও ব্যাকআপ</string>
+</resources>
